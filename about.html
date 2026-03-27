@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>About Us | Anoziva — UK Digital Marketing Agency</title>
+<meta name="description" content="Meet the Anoziva team. A UK-based digital marketing agency passionate about helping small businesses grow online through web design, SEO, branding and content marketing."/>
+<meta name="keywords" content="about Anoziva, UK digital marketing agency, small business marketing team, web design agency UK"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/main.css"/>
+<style>
+.values-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4rem; margin-top:3.5rem; }
+.value-card { background:var(--card); border-radius:var(--radius); padding:2rem; border:1px solid var(--border); }
+.value-card .v-icon { width:52px; height:52px; background:var(--cream); border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:1.4rem; }
+.value-card .v-icon svg { width:26px; height:26px; color:var(--accent-dk); }
+.value-card h3 { font-size:1.05rem; font-weight:700; margin-bottom:.7rem; }
+.value-card p { font-size:.85rem; color:var(--muted); line-height:1.7; font-weight:300; }
+
+.team-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.4rem; }
+.team-card { background:var(--card); border-radius:var(--radius); overflow:hidden; border:1px solid var(--border); transition:transform .25s,box-shadow .25s; }
+.team-card:hover { transform:translateY(-6px); box-shadow:0 20px 48px rgba(0,0,0,.09); }
+.team-avatar { height:220px; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; }
+.team-avatar svg { width:80px; height:80px; opacity:.35; }
+.team-info { padding:1.4rem; }
+.team-name { font-family:var(--display); font-size:1rem; font-weight:700; }
+.team-role { font-size:.8rem; color:var(--accent-dk); font-weight:600; margin:.25rem 0 .6rem; }
+.team-bio { font-size:.82rem; color:var(--muted); line-height:1.65; font-weight:300; }
+
+.why-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.why-item { display:flex; align-items:flex-start; gap:1rem; padding:1.2rem; background:var(--cream); border-radius:12px; }
+.why-icon { width:40px; height:40px; background:var(--off-white); border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.why-icon svg { width:20px; height:20px; color:var(--accent-dk); }
+.why-title { font-family:var(--display); font-size:.9rem; font-weight:700; margin-bottom:.25rem; }
+.why-desc { font-size:.82rem; color:var(--muted); font-weight:300; line-height:1.6; }
+
+.stats-row { display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; background:var(--ink); padding:4rem 5vw; }
+.stat-box { text-align:center; }
+.stat-box .num { font-family:var(--display); font-size:3rem; font-weight:800; color:var(--accent); letter-spacing:-.04em; }
+.stat-box .lbl { font-size:.82rem; color:rgba(245,242,238,.45); margin-top:.4rem; font-weight:300; }
+
+@media(max-width:900px){
+  .values-grid,.team-grid { grid-template-columns:1fr 1fr; }
+  .stats-row { grid-template-columns:1fr 1fr; gap:2.5rem; }
+}
+@media(max-width:600px){
+  .values-grid,.why-grid { grid-template-columns:1fr; }
+  .team-grid { grid-template-columns:1fr 1fr; }
+  .stats-row { grid-template-columns:1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="section-label">About Us</div>
+    <h1>A Team Passionate About<br/><em>Your Growth</em></h1>
+    <p>We're a UK-based digital marketing agency built specifically to help small businesses thrive online — through honest strategy, exceptional design, and measurable results.</p>
+  </div>
+</div>
+
+<div id="marquee-placeholder"></div>
+
+<!-- STORY -->
+<section style="display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center">
+  <div class="reveal">
+    <div class="section-label">Our Story</div>
+    <h2>Built for the Businesses That Keep Britain Running</h2>
+    <p style="margin-top:1.2rem;font-size:.95rem;color:var(--muted);font-weight:300;line-height:1.75;margin-bottom:1rem">Anoziva was founded because too many UK small businesses were paying agency fees for cookie-cutter websites that simply didn't deliver results. We set out to change that.</p>
+    <p style="font-size:.95rem;color:var(--muted);font-weight:300;line-height:1.75;margin-bottom:1rem">We bring together expertise in web design, technical SEO, brand strategy, and content creation under one roof — so your marketing always works as a joined-up whole, not a collection of disconnected tactics.</p>
+    <p style="font-size:.95rem;color:var(--muted);font-weight:300;line-height:1.75">From startups finding their feet to established businesses planning their next growth stage, we've helped companies across the UK build strong, sustainable online presences they're proud of.</p>
+    <a href="contact.html" class="btn-primary" style="margin-top:2rem">Start the Conversation</a>
+  </div>
+  <div class="reveal">
+    <div style="background:var(--ink);border-radius:24px;padding:3rem;color:var(--off-white);position:relative">
+      <div style="position:absolute;bottom:-18px;right:-18px;width:90px;height:90px;background:var(--accent);border-radius:16px;z-index:-1"></div>
+      <p style="font-size:1.15rem;font-weight:300;line-height:1.8;color:rgba(245,242,238,.75);font-style:italic">"We believe every small business deserves a <strong style="color:var(--accent);font-weight:600">professional, high-performing online presence</strong> — without the enterprise price tag or the agency runaround."</p>
+      <p style="margin-top:1.5rem;font-size:.82rem;color:rgba(245,242,238,.35)">— The Anoziva Founding Team</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-row">
+  <div class="stat-box reveal"><div class="num">150+</div><div class="lbl">Small businesses helped</div></div>
+  <div class="stat-box reveal"><div class="num">3×</div><div class="lbl">Average traffic growth in 90 days</div></div>
+  <div class="stat-box reveal"><div class="num">98%</div><div class="lbl">Client satisfaction rate</div></div>
+  <div class="stat-box reveal"><div class="num">6+</div><div class="lbl">Years of combined expertise</div></div>
+</div>
+
+<!-- VALUES -->
+<section style="background:var(--cream)">
+  <div class="section-label">Our Values</div>
+  <h2>What We Stand For</h2>
+  <div class="values-grid">
+    <div class="value-card reveal">
+      <div class="v-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3>Honesty Above All</h3>
+      <p>We tell you what you need to hear, not what you want to hear. No inflated promises, no vanity metrics — just honest strategy and transparent reporting.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="v-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+      <h3>Results Over Aesthetics</h3>
+      <p>Beautiful websites are great. Beautiful websites that generate revenue are better. Everything we build is optimised to drive real business outcomes.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="v-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+      <h3>Partnership, Not Projects</h3>
+      <p>We see ourselves as a long-term extension of your team, not just a vendor. Your growth is our growth — that's how we measure our own success.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="v-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+      <h3>Quality Without Compromise</h3>
+      <p>Affordable doesn't mean cheap. Every project receives the same meticulous attention to detail, regardless of the budget size.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="v-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <h3>Speed &amp; Responsiveness</h3>
+      <p>We know your time is precious. Fast turnarounds, same-day replies, and proactive communication are standard practice here.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="v-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+      <h3>Continuous Learning</h3>
+      <p>Digital marketing evolves fast. We invest heavily in staying ahead — so you always benefit from the latest best practices and platform changes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section>
+  <div class="section-label">The Team</div>
+  <h2>The People Behind Your Growth</h2>
+  <div class="team-grid" style="margin-top:3rem">
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:#e8f0fe"><svg viewBox="0 0 24 24" fill="none" stroke="#1a56db" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+      <div class="team-info"><div class="team-name">Daniel Okafor</div><div class="team-role">Founder &amp; Strategy Director</div><div class="team-bio">10+ years in digital strategy. Passionate about helping UK businesses unlock their online potential.</div></div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:#fef3e2"><svg viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+      <div class="team-info"><div class="team-name">Emma Clarke</div><div class="team-role">Lead Designer</div><div class="team-bio">Award-winning designer with a background in UX and brand identity for SMEs and scale-ups.</div></div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:#f0fdf4"><svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+      <div class="team-info"><div class="team-name">Marcus Webb</div><div class="team-role">Head of SEO</div><div class="team-bio">Technical SEO specialist with a proven track record of page-one rankings for competitive UK markets.</div></div>
+    </div>
+    <div class="team-card reveal">
+      <div class="team-avatar" style="background:#fdf2f8"><svg viewBox="0 0 24 24" fill="none" stroke="#9333ea" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+      <div class="team-info"><div class="team-name">Priya Shah</div><div class="team-role">Content Strategist</div><div class="team-bio">Former journalist turned content strategist. Expert in writing copy that ranks, converts, and resonates.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section style="background:var(--cream)">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center">
+    <div class="reveal">
+      <div class="section-label">Why Anoziva</div>
+      <h2>Why Small Businesses Choose Us</h2>
+      <p style="margin-top:1.2rem;font-size:.95rem;color:var(--muted);font-weight:300;line-height:1.75">We've deliberately kept our team lean and expert rather than large and generic. Every client works directly with senior specialists — not juniors following a script.</p>
+      <a href="packages.html" class="btn-primary" style="margin-top:2rem">View Our Packages</a>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-title">No Long-Term Lock-In</div><div class="why-desc">Flexible contracts — stay because of results, not obligation.</div></div></div>
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div><div><div class="why-title">Fixed, Clear Pricing</div><div class="why-desc">You'll always know what you're paying for before we start.</div></div></div>
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div><div class="why-title">Senior-Only Teams</div><div class="why-desc">Your project is handled by experienced specialists, every time.</div></div></div>
+      <div class="why-item"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .01L5 0a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14l-.08 2.92z"/></svg></div><div><div class="why-title">Always Reachable</div><div class="why-desc">Replies within 1 business day — guaranteed, not aspirational.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band" style="background:var(--accent);padding:5rem 5vw;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap">
+  <div><h2 style="font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.03em;color:var(--ink);max-width:560px">Want to Work With Us?</h2><p style="color:rgba(13,13,13,.55);font-weight:300;margin-top:.5rem">Book a free discovery call. No commitment, no sales pressure.</p></div>
+  <a href="contact.html" class="btn-primary" style="background:var(--ink);color:var(--off-white);flex-shrink:0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Book Your Free Call</a>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="js/nav-footer.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

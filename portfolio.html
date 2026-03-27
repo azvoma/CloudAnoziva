@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Portfolio | Our Work | Anoziva — UK Digital Marketing Agency</title>
+<meta name="description" content="See how Anoziva has helped UK small businesses grow online. Case studies covering web design, SEO, branding, and content marketing across multiple industries."/>
+<meta name="keywords" content="web design portfolio UK, digital marketing case studies, small business website examples, SEO results UK, branding portfolio"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/main.css"/>
+<style>
+.filter-bar { display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:3rem 5vw 0; }
+.filter-btn { padding:.5rem 1.2rem; border-radius:100px; border:1.5px solid var(--border); background:transparent; font-family:var(--body); font-size:.82rem; font-weight:500; color:var(--muted); cursor:pointer; transition:all .2s; }
+.filter-btn:hover,.filter-btn.active { background:var(--ink); color:var(--off-white); border-color:var(--ink); }
+
+.portfolio-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4rem; padding:3rem 5vw 6rem; }
+.p-item { border-radius:20px; overflow:hidden; border:1px solid var(--border); background:var(--card); transition:transform .25s,box-shadow .25s; cursor:pointer; }
+.p-item:hover { transform:translateY(-6px); box-shadow:0 20px 48px rgba(0,0,0,.1); }
+.p-item:nth-child(4) { grid-column:span 2; }
+
+.p-thumb { height:220px; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; }
+.p-item:nth-child(4) .p-thumb { height:260px; }
+.p-thumb svg.bg-icon { width:80px; height:80px; opacity:.2; }
+
+.p-thumb-1 { background:linear-gradient(135deg,#e8f4fd,#c8dff7); }
+.p-thumb-2 { background:linear-gradient(135deg,#fdf0e8,#f5d5b8); }
+.p-thumb-3 { background:linear-gradient(135deg,#edf8ed,#c2e8c2); }
+.p-thumb-4 { background:linear-gradient(135deg,#f5edf8,#dfc0eb); }
+.p-thumb-5 { background:linear-gradient(135deg,#fffde8,#f5e8a0); }
+.p-thumb-6 { background:linear-gradient(135deg,#e8fdf5,#b8eedd); }
+
+.p-body { padding:1.6rem; }
+.p-tags { display:flex; gap:.5rem; flex-wrap:wrap; margin-bottom:.8rem; }
+.p-tag { font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; background:var(--cream); color:var(--muted); padding:.25rem .65rem; border-radius:100px; }
+.p-name { font-family:var(--display); font-size:1.05rem; font-weight:700; margin-bottom:.4rem; }
+.p-sector { font-size:.8rem; color:var(--muted); margin-bottom:1rem; font-weight:300; }
+.p-result { display:flex; align-items:center; gap:.6rem; font-size:.84rem; color:var(--ink); font-weight:500; }
+.p-result svg { width:16px; height:16px; color:var(--accent-dk); flex-shrink:0; }
+
+/* Case study modal feel — stats row */
+.results-banner { background:var(--ink); padding:4rem 5vw; }
+.results-banner h2 { color:var(--off-white); margin-bottom:.6rem; }
+.results-banner > p { color:rgba(245,242,238,.45); font-weight:300; margin-bottom:3rem; }
+.rb-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; }
+.rb-item { border-left:2px solid rgba(200,255,0,.3); padding-left:1.5rem; }
+.rb-num { font-family:var(--display); font-size:2.5rem; font-weight:800; color:var(--accent); letter-spacing:-.04em; line-height:1; }
+.rb-label { font-size:.8rem; color:rgba(245,242,238,.4); margin-top:.4rem; font-weight:300; line-height:1.5; }
+
+/* testi strip */
+.testi-strip { padding:5rem 5vw; background:var(--cream); }
+.testi-strip h2 { margin-bottom:2.5rem; }
+.ts-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1.4rem; }
+.ts-card { background:var(--card); border-radius:18px; padding:2rem; border:1px solid var(--border); }
+.ts-stars { color:#f5a623; font-size:.82rem; letter-spacing:.1em; margin-bottom:1rem; }
+.ts-text { font-size:.9rem; line-height:1.75; color:var(--muted); font-weight:300; font-style:italic; margin-bottom:1.4rem; }
+.ts-author { display:flex; align-items:center; gap:.8rem; }
+.ts-av { width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:var(--display); font-weight:700; font-size:.82rem; color:#fff; }
+.ts-name { font-family:var(--display); font-size:.88rem; font-weight:700; }
+.ts-role { font-size:.76rem; color:var(--muted); }
+
+@media(max-width:900px){
+  .portfolio-grid { grid-template-columns:1fr 1fr; }
+  .p-item:nth-child(4) { grid-column:span 1; }
+  .rb-grid { grid-template-columns:1fr 1fr; }
+  .ts-grid { grid-template-columns:1fr; }
+}
+@media(max-width:600px){
+  .portfolio-grid { grid-template-columns:1fr; }
+  .p-item:nth-child(4) { grid-column:auto; }
+  .rb-grid { grid-template-columns:1fr 1fr; gap:1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="section-label">Our Work</div>
+    <h1>Built for Small Businesses.<br/><em>Results Proven.</em></h1>
+    <p>Every project is a collaboration. Here's how we've helped UK businesses across multiple industries build powerful, profitable online presences.</p>
+  </div>
+</div>
+
+<div id="marquee-placeholder"></div>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <button class="filter-btn active" onclick="filterPortfolio('all',this)">All Work</button>
+  <button class="filter-btn" onclick="filterPortfolio('web',this)">Web Design</button>
+  <button class="filter-btn" onclick="filterPortfolio('seo',this)">SEO</button>
+  <button class="filter-btn" onclick="filterPortfolio('brand',this)">Branding</button>
+  <button class="filter-btn" onclick="filterPortfolio('content',this)">Content</button>
+</div>
+
+<!-- PORTFOLIO GRID -->
+<div class="portfolio-grid" id="portfolio-grid">
+
+  <div class="p-item reveal" data-tags="web seo">
+    <div class="p-thumb p-thumb-1">
+      <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="#1a56db" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+    </div>
+    <div class="p-body">
+      <div class="p-tags"><span class="p-tag">Web Design</span><span class="p-tag">SEO</span></div>
+      <div class="p-name">Bloom Interiors</div>
+      <div class="p-sector">Home &amp; Interiors — London</div>
+      <div class="p-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>340% increase in organic traffic within 6 months</div>
+    </div>
+  </div>
+
+  <div class="p-item reveal" data-tags="seo brand">
+    <div class="p-thumb p-thumb-2">
+      <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="#c2710a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </div>
+    <div class="p-body">
+      <div class="p-tags"><span class="p-tag">Local SEO</span><span class="p-tag">Branding</span></div>
+      <div class="p-name">Premier Build</div>
+      <div class="p-sector">Construction &amp; Trades — Manchester</div>
+      <div class="p-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>Page 1 Google ranking for 12 local keywords in 3 months</div>
+    </div>
+  </div>
+
+  <div class="p-item reveal" data-tags="web content">
+    <div class="p-thumb p-thumb-3">
+      <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+    </div>
+    <div class="p-body">
+      <div class="p-tags"><span class="p-tag">Web Design</span><span class="p-tag">Content</span></div>
+      <div class="p-name">Spice &amp; Table</div>
+      <div class="p-sector">Hospitality — Birmingham</div>
+      <div class="p-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>Online bookings up 220% within 2 months of launch</div>
+    </div>
+  </div>
+
+  <div class="p-item reveal" data-tags="brand web">
+    <div class="p-thumb p-thumb-4">
+      <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+    </div>
+    <div class="p-body">
+      <div class="p-tags"><span class="p-tag">Brand Identity</span><span class="p-tag">Web Design</span></div>
+      <div class="p-name">Westside Physio</div>
+      <div class="p-sector">Healthcare — Leeds</div>
+      <div class="p-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>180% increase in new patient enquiries after rebrand</div>
+    </div>
+  </div>
+
+  <div class="p-item reveal" data-tags="seo content">
+    <div class="p-thumb p-thumb-5">
+      <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+    </div>
+    <div class="p-body">
+      <div class="p-tags"><span class="p-tag">SEO</span><span class="p-tag">Content</span></div>
+      <div class="p-name">KleanBox Co.</div>
+      <div class="p-sector">E-commerce / FMCG — Bristol</div>
+      <div class="p-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>Revenue from organic search up 280% year-on-year</div>
+    </div>
+  </div>
+
+  <div class="p-item reveal" data-tags="web brand">
+    <div class="p-thumb p-thumb-6">
+      <svg class="bg-icon" viewBox="0 0 24 24" fill="none" stroke="#0e7a60" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+    </div>
+    <div class="p-body">
+      <div class="p-tags"><span class="p-tag">Web Design</span><span class="p-tag">Branding</span></div>
+      <div class="p-name">The Anchor Group</div>
+      <div class="p-sector">Professional Services — Edinburgh</div>
+      <div class="p-result"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>55% reduction in bounce rate, 3× more leads per month</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- RESULTS BANNER -->
+<div class="results-banner">
+  <div class="section-label light">By the Numbers</div>
+  <h2 class="light">Results That Speak<br/><em>for Themselves</em></h2>
+  <p>Aggregated across all active client projects over the past 12 months.</p>
+  <div class="rb-grid">
+    <div class="rb-item reveal"><div class="rb-num">340%</div><div class="rb-label">Highest single-client traffic increase achieved</div></div>
+    <div class="rb-item reveal"><div class="rb-num">3×</div><div class="rb-label">Average improvement in lead generation</div></div>
+    <div class="rb-item reveal"><div class="rb-num">pg 1</div><div class="rb-label">Google rankings achieved for 94% of target keywords</div></div>
+    <div class="rb-item reveal"><div class="rb-num">150+</div><div class="rb-label">Small businesses helped across the UK</div></div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<div class="testi-strip">
+  <div class="section-label">Client Reviews</div>
+  <h2>What Our Clients Say</h2>
+  <div class="ts-grid">
+    <div class="ts-card reveal">
+      <div class="ts-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="ts-text">"The team at Anoziva transformed our website into a genuine lead-generation machine. We went from 2–3 enquiries per week to 15–20. The investment paid for itself within the first month."</div>
+      <div class="ts-author"><div class="ts-av" style="background:#9abf00">SR</div><div><div class="ts-name">Sarah R.</div><div class="ts-role">Owner, Bloom Interiors — London</div></div></div>
+    </div>
+    <div class="ts-card reveal">
+      <div class="ts-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="ts-text">"I was sceptical about investing in SEO — but within 3 months we were appearing on page one for searches we'd never ranked for. Our phone hasn't stopped ringing. Worth every penny."</div>
+      <div class="ts-author"><div class="ts-av" style="background:#1a56db">JM</div><div><div class="ts-name">James M.</div><div class="ts-role">Director, Premier Build — Manchester</div></div></div>
+    </div>
+    <div class="ts-card reveal">
+      <div class="ts-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="ts-text">"We needed a complete brand overhaul and Anoziva delivered beyond our expectations. The new identity has completely changed how customers perceive us — we look like the premium business we are."</div>
+      <div class="ts-author"><div class="ts-av" style="background:#7c3aed">AT</div><div><div class="ts-name">Dr. Aisha T.</div><div class="ts-role">Founder, Westside Physio — Leeds</div></div></div>
+    </div>
+    <div class="ts-card reveal">
+      <div class="ts-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="ts-text">"Finally an agency that treats you like a partner, not just an invoice. They clearly understood our industry, came back with ideas we hadn't considered, and delivered everything on time."</div>
+      <div class="ts-author"><div class="ts-av" style="background:#0e7a60">MP</div><div><div class="ts-name">Mark P.</div><div class="ts-role">MD, The Anchor Group — Edinburgh</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-band" style="background:var(--accent);padding:5rem 5vw;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap">
+  <div><h2 style="font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.03em;color:var(--ink);max-width:560px">Ready to Become Our Next Success Story?</h2><p style="color:rgba(13,13,13,.55);font-weight:300;margin-top:.5rem">Book a free discovery call — we'll outline exactly how we'd approach your project.</p></div>
+  <a href="contact.html" class="btn-primary" style="background:var(--ink);color:var(--off-white);flex-shrink:0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Start Your Project</a>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="js/nav-footer.js"></script>
+<script src="js/main.js"></script>
+<script>
+function filterPortfolio(tag, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.p-item').forEach(item => {
+    if (tag === 'all' || item.dataset.tags.includes(tag)) {
+      item.style.display = '';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Services | Web Design, SEO, Branding &amp; Content Marketing | Anoziva</title>
+<meta name="description" content="Anoziva offers web design, SEO, branding, content marketing and social media services for UK small businesses. Affordable, data-driven digital marketing that delivers results."/>
+<meta name="keywords" content="web design services UK, SEO services UK, branding agency UK, content marketing services, social media marketing, affordable digital marketing UK"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/main.css"/>
+<style>
+.service-block { display:grid; grid-template-columns:1fr 1fr; gap:6rem; align-items:center; padding:6rem 5vw; }
+.service-block:nth-child(even) { background:var(--cream); }
+.service-block:nth-child(even) .sb-visual { order:-1; }
+.sb-icon { width:64px; height:64px; background:var(--cream); border-radius:18px; display:flex; align-items:center; justify-content:center; margin-bottom:1.5rem; }
+.sb-icon svg { width:30px; height:30px; color:var(--accent-dk); }
+.service-block:nth-child(even) .sb-icon { background:var(--off-white); }
+.sb-label { font-size:.72rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--accent-dk); margin-bottom:.8rem; }
+.sb-text h2 { margin-bottom:1.2rem; }
+.sb-text p { font-size:.95rem; color:var(--muted); line-height:1.75; font-weight:300; margin-bottom:.9rem; }
+.feature-list { list-style:none; display:flex; flex-direction:column; gap:.7rem; margin:1.5rem 0 2rem; }
+.feature-list li { display:flex; align-items:center; gap:.8rem; font-size:.88rem; color:var(--muted); font-weight:400; }
+.feature-list li svg { width:16px; height:16px; color:var(--accent-dk); flex-shrink:0; }
+
+.sb-visual-card { background:var(--ink); border-radius:24px; padding:2.5rem; color:var(--off-white); position:relative; overflow:hidden; }
+.sb-visual-card::before { content:''; position:absolute; top:-50%; right:-30%; width:300px; height:300px; background:var(--accent); opacity:.07; border-radius:50%; }
+.sb-vc-label { font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; color:rgba(245,242,238,.35); margin-bottom:1.5rem; }
+.sb-stat { margin-bottom:1.5rem; }
+.sb-stat-num { font-family:var(--display); font-size:3rem; font-weight:800; color:var(--accent); letter-spacing:-.04em; line-height:1; }
+.sb-stat-desc { font-size:.82rem; color:rgba(245,242,238,.45); margin-top:.4rem; font-weight:300; }
+.sb-tags { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1.5rem; }
+.sb-tags span { font-size:.72rem; font-weight:500; background:rgba(200,255,0,.1); color:rgba(200,255,0,.85); padding:.3rem .75rem; border-radius:100px; letter-spacing:.04em; }
+
+@media(max-width:900px){
+  .service-block { grid-template-columns:1fr; gap:3rem; }
+  .service-block:nth-child(even) .sb-visual { order:0; }
+}
+</style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="section-label">Our Services</div>
+    <h1>Everything Your Business<br/>Needs to <em>Dominate Online</em></h1>
+    <p>A complete suite of digital marketing services — each one designed to work seamlessly with the others, delivering compounding growth for your business.</p>
+  </div>
+</div>
+
+<div id="marquee-placeholder"></div>
+
+<!-- WEB DESIGN -->
+<div class="service-block" id="web-design">
+  <div class="sb-text reveal">
+    <div class="sb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+    <div class="sb-label">Web Design &amp; Development</div>
+    <h2>Websites Built to<br/><em>Convert &amp; Rank</em></h2>
+    <p>Your website is your most powerful marketing asset. We design and build fast, beautiful, SEO-optimised WordPress websites that are engineered to turn visitors into paying customers.</p>
+    <p>Every site is mobile-first, fully responsive, and built with clean code — a hallmark of the best website designers for small business in the UK.</p>
+    <ul class="feature-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Custom WordPress design &amp; development</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Mobile-first, fully responsive layouts</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>On-page SEO baked in from day one</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Page speed &amp; Core Web Vitals optimised</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>E-commerce &amp; landing page development</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Google Analytics &amp; Search Console setup</li>
+    </ul>
+    <a href="contact.html" class="btn-primary">Get a Free Web Design Quote</a>
+  </div>
+  <div class="sb-visual reveal">
+    <div class="sb-visual-card">
+      <div class="sb-vc-label">Typical client results — web design</div>
+      <div class="sb-stat"><div class="sb-stat-num">14d</div><div class="sb-stat-desc">Average delivery time for starter sites</div></div>
+      <div class="sb-stat"><div class="sb-stat-num">99</div><div class="sb-stat-desc">Google PageSpeed score target (mobile)</div></div>
+      <div class="sb-tags"><span>WordPress</span><span>WooCommerce</span><span>Responsive</span><span>SEO-Ready</span><span>Secure HTTPS</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SEO -->
+<div class="service-block" id="seo">
+  <div class="sb-text reveal">
+    <div class="sb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+    <div class="sb-label">SEO &amp; Local SEO</div>
+    <h2>Get Found by Customers<br/><em>Already Looking</em></h2>
+    <p>Search engine optimisation isn't about gaming algorithms — it's about making sure the right people find you at the right moment. We combine technical excellence with strategic content to drive sustainable, compounding search traffic.</p>
+    <p>Our local SEO service is specifically designed to put UK small businesses on the map — literally — appearing in Google's local pack for searches in your area.</p>
+    <ul class="feature-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Comprehensive keyword research &amp; strategy</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Full technical SEO audit &amp; fixes</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Google Business Profile optimisation</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Local citation building &amp; management</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Link building &amp; domain authority growth</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Monthly ranking reports &amp; recommendations</li>
+    </ul>
+    <a href="contact.html" class="btn-primary">Get a Free SEO Audit</a>
+  </div>
+  <div class="sb-visual reveal">
+    <div class="sb-visual-card">
+      <div class="sb-vc-label">Typical client results — SEO</div>
+      <div class="sb-stat"><div class="sb-stat-num">3×</div><div class="sb-stat-desc">Average organic traffic increase in 90 days</div></div>
+      <div class="sb-stat"><div class="sb-stat-num">pg 1</div><div class="sb-stat-desc">Google ranking achieved for local search terms</div></div>
+      <div class="sb-tags"><span>Technical SEO</span><span>Local SEO</span><span>Link Building</span><span>Content SEO</span><span>Schema Markup</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- BRANDING -->
+<div class="service-block" id="branding">
+  <div class="sb-text reveal">
+    <div class="sb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg></div>
+    <div class="sb-label">Branding &amp; Identity</div>
+    <h2>A Brand That Stands Out<br/><em>and Stands the Test of Time</em></h2>
+    <p>Your brand is far more than a logo — it's the entire experience customers have with your business. We build cohesive brand identities that build trust, enhance recognition, and set you apart from competitors.</p>
+    <p>From in-depth market research and competitor analysis to logo design and brand guidelines, we deliver end-to-end brand strategy solutions tailored to your business.</p>
+    <ul class="feature-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Brand strategy &amp; positioning</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Logo design &amp; visual identity</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Colour palette &amp; typography system</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Tone of voice &amp; brand messaging</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Brand guidelines &amp; asset library</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Brand refresh &amp; rebranding</li>
+    </ul>
+    <a href="contact.html" class="btn-primary">Discuss Your Brand</a>
+  </div>
+  <div class="sb-visual reveal">
+    <div class="sb-visual-card">
+      <div class="sb-vc-label">What's included in branding</div>
+      <div style="display:flex;flex-direction:column;gap:1rem">
+        <div style="display:flex;align-items:center;gap:1rem;padding:1rem;background:rgba(255,255,255,.06);border-radius:12px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(200,255,0,.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <span style="font-size:.88rem;color:rgba(245,242,238,.7)">Market research &amp; competitor analysis</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:1rem;padding:1rem;background:rgba(255,255,255,.06);border-radius:12px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(200,255,0,.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <span style="font-size:.88rem;color:rgba(245,242,238,.7)">3 initial logo concepts, unlimited revisions</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:1rem;padding:1rem;background:rgba(255,255,255,.06);border-radius:12px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(200,255,0,.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <span style="font-size:.88rem;color:rgba(245,242,238,.7)">Full brand guidelines document</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:1rem;padding:1rem;background:rgba(255,255,255,.06);border-radius:12px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(200,255,0,.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <span style="font-size:.88rem;color:rgba(245,242,238,.7)">All source files (AI, SVG, PNG, PDF)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="service-block" id="content">
+  <div class="sb-text reveal">
+    <div class="sb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+    <div class="sb-label">Content Marketing</div>
+    <h2>Content That Ranks,<br/><em>Converts &amp; Builds Authority</em></h2>
+    <p>Search engines prioritise high-quality, relevant content. Our content writing services cover blog posts, website copy, case studies, infographics, and more — every piece optimised to rank higher and attract the right audience.</p>
+    <p>We use a data-driven strategy that includes keyword research, topic planning, content creation, and performance tracking — continuously refining to maximise your ROI.</p>
+    <ul class="feature-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>SEO-optimised blog posts &amp; articles</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Website copywriting &amp; landing pages</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Case studies &amp; testimonial content</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Content strategy &amp; editorial calendar</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Email newsletter content</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Performance tracking &amp; optimisation</li>
+    </ul>
+    <a href="contact.html" class="btn-primary">Start a Content Strategy</a>
+  </div>
+  <div class="sb-visual reveal">
+    <div class="sb-visual-card">
+      <div class="sb-vc-label">Content marketing results</div>
+      <div class="sb-stat"><div class="sb-stat-num">55%</div><div class="sb-stat-desc">More website visitors from organic content</div></div>
+      <div class="sb-stat"><div class="sb-stat-num">6×</div><div class="sb-stat-desc">More leads from businesses with active blogs</div></div>
+      <div class="sb-tags"><span>Blog Writing</span><span>Copywriting</span><span>SEO Content</span><span>Email</span><span>Strategy</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SOCIAL -->
+<div class="service-block" id="social">
+  <div class="sb-text reveal">
+    <div class="sb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2H3v16h5v4l4-4h5l4-4V2z"/></svg></div>
+    <div class="sb-label">Social Media Marketing</div>
+    <h2>Turn Followers into<br/><em>Loyal Customers</em></h2>
+    <p>Social media is one of the most cost-effective channels for small business growth — when it's done with strategy. We handle everything from content creation and scheduling to paid social campaigns that reach your exact audience.</p>
+    <ul class="feature-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Platform strategy (LinkedIn, Instagram, Facebook)</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Content creation &amp; graphic design</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Scheduling &amp; community management</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Paid social &amp; retargeting campaigns</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Performance analytics &amp; monthly reports</li>
+    </ul>
+    <a href="contact.html" class="btn-primary">Grow Your Social Presence</a>
+  </div>
+  <div class="sb-visual reveal">
+    <div class="sb-visual-card">
+      <div class="sb-vc-label">Social media management</div>
+      <div class="sb-stat"><div class="sb-stat-num">4×</div><div class="sb-stat-desc">Average engagement increase in first 60 days</div></div>
+      <div class="sb-tags"><span>LinkedIn</span><span>Instagram</span><span>Facebook</span><span>Paid Ads</span><span>Reels &amp; Video</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ANALYTICS -->
+<div class="service-block" id="analytics">
+  <div class="sb-text reveal">
+    <div class="sb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+    <div class="sb-label">Performance &amp; Analytics</div>
+    <h2>Know Exactly What's Working<br/><em>and Why</em></h2>
+    <p>Data without interpretation is just noise. We set up robust tracking, produce clear monthly reports, and translate the numbers into actionable decisions that continuously improve your results.</p>
+    <ul class="feature-list">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Google Analytics 4 setup &amp; configuration</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Conversion tracking &amp; goal setup</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Monthly performance reports &amp; insights</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>A/B testing &amp; conversion rate optimisation</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Competitor benchmarking</li>
+    </ul>
+    <a href="contact.html" class="btn-primary">Set Up Your Tracking</a>
+  </div>
+  <div class="sb-visual reveal">
+    <div class="sb-visual-card">
+      <div class="sb-vc-label">Analytics snapshot</div>
+      <div class="sb-stat"><div class="sb-stat-num">100%</div><div class="sb-stat-desc">Clear monthly reporting — no vanity metrics</div></div>
+      <div class="sb-tags"><span>Google Analytics 4</span><span>Search Console</span><span>CRO</span><span>A/B Testing</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-band" style="background:var(--accent);padding:5rem 5vw;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap">
+  <div><h2 style="font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.03em;color:var(--ink);max-width:560px">Not Sure Which Services You Need?</h2><p style="color:rgba(13,13,13,.55);font-weight:300;margin-top:.5rem">Book a free call — we'll assess your situation and recommend the best path forward.</p></div>
+  <a href="contact.html" class="btn-primary" style="background:var(--ink);color:var(--off-white);flex-shrink:0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Book a Free Discovery Call</a>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="js/nav-footer.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
